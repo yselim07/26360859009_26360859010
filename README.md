@@ -14,13 +14,21 @@
 Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum, Cam) üzerinde 9 adet deney yapılmasını simüle eden, C dili ile yazılan konsol tabanlı bir programdır.
 ## Simülasyondaki Deneyler
 1.Isı Miktarı Deneyi 
+
 2.Sıcaklık Değişimi Deneyi 
+
 3.Kütle Ölçüm Deneyi 
+
 4.Isı Sığası Deneyi 
+
 5.Boyca Uzama Deneyi 
+
 6.Hacimce Genleşme Deneyi 
+
 7.Isı İletimi Deneyi 
+
 8.Isıtıcı Süresi Deneyi 
+
 9.Isıl Denge (Kalorimetre) Deneyi 
 
 
@@ -35,7 +43,11 @@ Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demi
 
 
 ## Derleme ve Çalıştırma
+
 `git clone https://github.com/yselim07/26360859009_26360859010/`
+
 `cd isil-deney-simülasyonu`
+
 `gcc main.c -o simülasyonu`
+
 `./simulasyon`

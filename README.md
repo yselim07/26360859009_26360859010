@@ -1,6 +1,6 @@
 # 26360859009_26360859010
 
-# Isıl Deney Simülasyonu
+## Isıl Deney Simülasyonu
 **Bursa Teknik Üniversitesi — Bilgisayar Mühendisliği**
 **Algoritma ve Programlama Proje Ödevi**
 

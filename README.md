@@ -14,27 +14,27 @@
 
 Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum, Cam) üzerinde 9 adet deney yapılmasını simüle eden, C dili ile yazılan konsol tabanlı bir programdır.
 ## Simülasyondaki Deneyler
-1.Isı Miktarı Deneyi 
+1. Isı Miktarı Deneyi 
 
-2.Sıcaklık Değişimi Deneyi 
+2. Sıcaklık Değişimi Deneyi 
 
-3.Kütle Ölçüm Deneyi 
+3. Kütle Ölçüm Deneyi 
 
-4.Isı Sığası Deneyi 
+4. Isı Sığası Deneyi 
 
-5.Boyca Uzama Deneyi 
+5. Boyca Uzama Deneyi 
 
-6.Hacimce Genleşme Deneyi 
+6. Hacimce Genleşme Deneyi 
 
-7.Isı İletimi Deneyi 
+7. Isı İletimi Deneyi 
 
-8.Isıtıcı Süresi Deneyi 
+8. Isıtıcı Süresi Deneyi 
 
-9.Isıl Denge (Kalorimetre) Deneyi 
+9. Isıl Denge (Kalorimetre) Deneyi 
 
 
 ## Teknik Detaylar
-- Yalnızca <stdio.h> ve <stlib.h> kullanılmıştır.
+- Yalnızca <stdio.h> ve <stdlib.h> kullanılmıştır.
 - Struct yapısı yasak olduğundan diziler paralel dizi olarak tutulur.
 - Dizilere pointer aritmetiği ile (*(dizi + i)) erişilmiştir.
 - Deneyler sonuç dizisine bellek ayırmak için malloc fonksiyonu kullanılır NULL kontrolü yapılır, kullanılan belleği temizlemek için free fonksiyonu kullanılmıştır.

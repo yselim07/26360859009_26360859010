@@ -2,6 +2,7 @@
 
 ## Isıl Deney Simülasyonu
 **Bursa Teknik Üniversitesi — Bilgisayar Mühendisliği**
+
 **Algoritma ve Programlama Proje Ödevi**
 
 ## Öğrencilerin Bilgileri:
@@ -12,7 +13,7 @@
 **Isıl Deney Simülasyonu | Grup Çalışması**
 
 
-Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum, Cam) üzerinde 9 adet deney yapılmasını simüle eden, C dili ile yazılan konsol tabanlı bir programdır.
+Bu proje bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir, Gümüş, Altın, Kurşun, Titanyum, Cam) üzerinde 9 adet deney yapılmasını simüle eden, C dili ile yazılan konsol tabanlı bir programdır.
 ## Simülasyondaki Deneyler
 1. Isı Miktarı Deneyi 
 
@@ -34,11 +35,11 @@ Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demi
 
 
 ## Teknik Detaylar
-- Yalnızca <stdio.h> ve <stdlib.h> kullanılmıştır.
+- Yalnızca `<stdio.h>` ve `<stdlib.h>` kullanılmıştır.
 - Struct yapısı yasak olduğundan diziler paralel dizi olarak tutulur.
 - Dizilere pointer aritmetiği ile (*(dizi + i)) erişilmiştir.
 - Deneyler sonuç dizisine bellek ayırmak için malloc fonksiyonu kullanılır NULL kontrolü yapılır, kullanılan belleği temizlemek için free fonksiyonu kullanılmıştır.
-- Negatif girdiler kullanılamayacağı için ternary(?:) operatörü ile mutlak alınmıştır.
+- Negatif olamayacak girdiler için ternary(?:) operatörü ile mutlak değeri alınmıştır.
 - Her deney sonunda en yüksek/en düşük malzeme ve fiziksel yorum yazdırılır.
 - 0 seçeneği girilince çıkışta oturum boyunca yapılan deney sayılarını gösterir.
 

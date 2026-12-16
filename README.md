@@ -1,6 +1,7 @@
 # 26360859009_26360859010
 
 # Isıl Deney Simülasyonu
+**Bursa Teknik Üniversitesi — Bilgisayar Mühendisliği**
 **Algoritma ve Programlama Proje Ödevi**
 
 ## Öğrencilerin Bilgileri:
@@ -44,10 +45,10 @@ Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demi
 
 ## Derleme ve Çalıştırma
 
-`git clone https://github.com/yselim07/26360859009_26360859010/`
+`git clone https://github.com/yselim07/26360859009_26360859010.git`
 
-`cd isil-deney-simülasyonu`
+`cd 26360859009_26360859010`
 
-`gcc main.c -o simülasyonu`
+`gcc src/26360859009_26360859010_proje.c -o simulasyon`
 
 `./simulasyon`

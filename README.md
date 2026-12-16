@@ -52,4 +52,4 @@ Bu proje bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir,
 
 `gcc src/26360859009_26360859010_proje.c -o simulasyon`
 
-`./simulasyon`
+`./simulasyon` göt yavuz

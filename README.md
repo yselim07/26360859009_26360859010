@@ -38,7 +38,7 @@ Bu projede bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demi
 - Struct yapısı yasak olduğundan diziler paralel dizi olarak tutulur.
 - Dizilere pointer aritmetiği ile (*(dizi + i)) erişilmiştir.
 - Deneyler sonuç dizisine bellek ayırmak için malloc fonksiyonu kullanılır NULL kontrolü yapılır, kullanılan belleği temizlemek için free fonksiyonu kullanılmıştır.
-- Negatif değer girdilerini ternary(?:) operatörü kullanılmıştır.
+- Negatif girdiler kullanılamayacağı için ternary(?:) operatörü ile mutlak alınmıştır.
 - Her deney sonunda en yüksek/en düşük malzeme ve fiziksel yorum yazdırılır.
 - 0 seçeneği girilince çıkışta oturum boyunca yapılan deney sayılarını gösterir.
 

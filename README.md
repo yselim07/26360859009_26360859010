@@ -6,7 +6,7 @@
 
 ## Öğrencilerin Bilgileri:
 - Ad Soyad: Yavuz Selim Uluçay &ensp; Öğrenci Numarası: 26360859009                                 
-- Ad Soyad: Kerem Karabulut    &ensp;    Öğrenci Numarası: 263608590010
+- Ad Soyad: Kerem Karabulut     &ensp; Öğrenci Numarası: 263608590010
 
 ## Proje Konusu
 **Isıl Deney Simülasyonu | Grup Çalışması**

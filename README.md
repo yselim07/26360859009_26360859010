@@ -5,8 +5,8 @@
 **Algoritma ve Programlama Proje Ödevi**
 
 ## Öğrencilerin Bilgileri:
-- Ad Soyad: Yavuz Selim Uluçay                    - Ad Soyad: Kerem Karabulut
-- Öğrenci Numarası: 26360859009                   - Öğrenci Numarası: 263608590010
+- Ad Soyad: Yavuz Selim Uluçay                                      - Ad Soyad: Kerem Karabulut
+- Öğrenci Numarası: 26360859009                                     - Öğrenci Numarası: 263608590010
 
 ## Proje Konusu
 **Isıl Deney Simülasyonu | Grup Çalışması**

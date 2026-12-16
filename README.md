@@ -19,7 +19,7 @@ Bu proje bir malzeme mühendisinin 8 farklı malzeme (Alüminyum, Bakır, Demir,
 
 2. Sıcaklık Değişimi Deneyi 
 
-3. Kütle Ölçüm deneyi
+3. Kütle Ölçüm Deneyi
 
 4. Isı Sığası Deneyi 
 
